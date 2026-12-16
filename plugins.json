@@ -43,32 +43,11 @@
         "name": "Hdfilmcehennemi"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-0a905746381057c37e4f05a552c2ad2d2a48d3b7cf01a06befd925a2a2254a25",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/pevek-eklentileri",
-        "fileSize": 291743,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "masterlvnt-glitch"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 23001,
-        "internalName": "Hdfilmcehennemi2",
-        "description": "Hdfilmcehennemi 2 (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/pevek-eklentileri/builds/Hdfilmcehennemi2.cs3",
-        "name": "Hdfilmcehennemi2"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-89e5288ad1ac9713edf2fba825b490842ea2fbf2adc1b27607611bb7d0f9db3e",
+        "fileHash": "sha256-2951267cfcad764a113ed8e2bd6bb4e5c69ae9749c9af4ed8f9ff3058b0ce20d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/masterlvnt-glitch/pevek-eklentileri",
-        "fileSize": 293496,
+        "fileSize": 292879,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -79,18 +58,18 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 23001,
+        "version": 23002,
         "internalName": "OnLineFilmPaket",
-        "description": "3 siteli paket: FullHDFilmizlesene, Hdfilmcehennemi -, Hdfilmcehennemi 2 \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "description": "2 siteli paket: FullHDFilmizlesene, Hdfilmcehennemi - \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/masterlvnt-glitch/pevek-eklentileri/builds/OnLineFilmPaket.cs3",
         "name": "OnLineFilmPaket"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-0c55eb8bd4c1cc7cc27a5f0b08ee5570eeea20810697b0b2e62b21dbcecf6f21",
+        "fileHash": "sha256-c29538fb917997a70e83a1d40844f44de845661c62f2360bdd62546a68792b93",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/masterlvnt-glitch/pevek-eklentileri",
-        "fileSize": 293436,
+        "fileSize": 292792,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -101,9 +80,9 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 23001,
+        "version": 23002,
         "internalName": "UserlvntPaket",
-        "description": "3 siteli paket: FullHDFilmizlesene, Hdfilmcehennemi -, Hdfilmcehennemi 2 \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "description": "2 siteli paket: FullHDFilmizlesene, Hdfilmcehennemi - \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/masterlvnt-glitch/pevek-eklentileri/builds/UserlvntPaket.cs3",
         "name": "UserlvntPaket"
     }

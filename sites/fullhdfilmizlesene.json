@@ -4,9 +4,9 @@
   "name": "FULLHDFİLMİZLESENE",
   "mainUrl": "https://www.fullhdfilmizlesene.now",
   "lang": "tr",
-  "types": ["Movie", "TvSeries", "Anime"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 5,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/{query}",

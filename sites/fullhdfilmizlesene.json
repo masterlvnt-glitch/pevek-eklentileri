@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "fullhdfilmizlesene",
-  "name": "FullHDFilmizlesene",
+  "name": "FULLHDFİLMİZLESENE",
   "mainUrl": "https://www.fullhdfilmizlesene.now",
   "lang": "tr",
   "types": ["Movie", "TvSeries", "Anime"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/{query}",

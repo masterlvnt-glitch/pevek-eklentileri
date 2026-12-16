@@ -10,7 +10,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt-glitch/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler (2)
-- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- FULLHDFİLMİZLESENE — https://www.fullhdfilmizlesene.now
 - HDFİLMCEHENNEMİ — https://hdcehennemi.com
 
 ## Paketler

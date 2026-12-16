@@ -10,8 +10,8 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/masterlvnt-gli
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt-glitch/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
-- **Hdfilmcehennemi -** — https://hdcehennemi.com
+- **FULLHDFİLMİZLESENE** — https://www.fullhdfilmizlesene.now
+- **HDFİLMCEHENNEMİ** — https://hdcehennemi.com
 
 ## Paketler
 - **on-line film**: fullhdfilmizlesene, hdfilmcehennemi

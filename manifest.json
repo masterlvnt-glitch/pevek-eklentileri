@@ -6,9 +6,9 @@
   "scrapers": [
     {
       "id": "fullhdfilmizlesene",
-      "name": "FullHDFilmizlesene",
+      "name": "FULLHDFİLMİZLESENE",
       "description": "fullhdfilmizlesene.now — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "23.0.5",
       "author": "masterlvnt-glitch",
       "supportedTypes": [
         "movie",
@@ -28,9 +28,9 @@
     },
     {
       "id": "hdfilmcehennemi",
-      "name": "Hdfilmcehennemi -",
+      "name": "HDFİLMCEHENNEMİ",
       "description": "hdcehennemi.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "23.0.3",
       "author": "masterlvnt-glitch",
       "supportedTypes": [
         "movie",

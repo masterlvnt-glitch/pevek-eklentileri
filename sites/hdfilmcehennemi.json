@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "id": "hdfilmcehennemi",
+  "name": "Hdfilmcehennemi -",
+  "mainUrl": "https://hdcehennemi.com",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/?s={query}",
+    "method": "GET",
+    "body": null,
+    "item": "div.listmovie",
+    "title": "img@alt || a@text || @text",
+    "href": "a@href",
+    "poster": "img@data-src || img@src",
+    "year": null,
+    "base": null,
+    "itemUrl": null,
+    "jsonVar": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/page/{page}/",
+      "item": "#listehizala > div"
+    },
+    {
+      "name": "Aksiyon Filmleri",
+      "url": "{mainUrl}/kategori/aksiyon/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Diziler",
+      "url": "{mainUrl}/kategori/dizi/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Fantastik Filmleri",
+      "url": "{mainUrl}/kategori/fantastik/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Komedi Filmleri",
+      "url": "{mainUrl}/kategori/komedi/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Korku Filmleri",
+      "url": "{mainUrl}/kategori/korku/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Macera Filmleri",
+      "url": "{mainUrl}/kategori/macera/page/{page}/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || .title h1@text",
+    "poster": "meta[property=og:image]@content || .poster img@data-src",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": "a[rel=tag]@text",
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "url": null,
+    "recommendations": {
+      "item": "div.listmovie",
+      "title": "img@alt || a@text || @text",
+      "href": "a@href",
+      "poster": "img@data-src || img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": [],
+    "prefer": [],
+    "only": false,
+    "headers": null,
+    "chain": null,
+    "chainPage": null
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null,
+  "m3u": null
+}

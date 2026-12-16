@@ -11,7 +11,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (2)
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
-- Hdfilmcehennemi - — https://hdcehennemi.com
+- HDFİLMCEHENNEMİ — https://hdcehennemi.com
 
 ## Paketler
 - on-line film: fullhdfilmizlesene, hdfilmcehennemi

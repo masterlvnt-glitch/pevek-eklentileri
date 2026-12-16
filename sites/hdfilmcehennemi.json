@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "hdfilmcehennemi",
-  "name": "Hdfilmcehennemi -",
+  "name": "HDFİLMCEHENNEMİ",
   "mainUrl": "https://hdcehennemi.com",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",

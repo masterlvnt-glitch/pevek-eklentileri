@@ -12,8 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt
 ## Siteler
 - **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
 - **Hdfilmcehennemi -** — https://hdcehennemi.com
-- **Hdfilmcehennemi 2** — https://www.hdfilmcehennemi.nl
 
 ## Paketler
-- **on-line film**: fullhdfilmizlesene, hdfilmcehennemi, hdfilmcehennemi22
-- **userlvnt**: fullhdfilmizlesene, hdfilmcehennemi, hdfilmcehennemi22
+- **on-line film**: fullhdfilmizlesene, hdfilmcehennemi
+- **userlvnt**: fullhdfilmizlesene, hdfilmcehennemi

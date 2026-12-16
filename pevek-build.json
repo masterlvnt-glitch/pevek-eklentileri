@@ -1,15 +1,14 @@
 {
-  "builtAt": "2026-12-16T16:31:52.846Z",
+  "builtAt": "2026-12-16T16:42:21.239Z",
   "repo": "masterlvnt-glitch/pevek-eklentileri",
-  "sites": 3,
+  "sites": 2,
   "bundles": 2,
   "cloudstreamModules": [
     "FullHDFilmizlesene",
     "Hdfilmcehennemi",
-    "Hdfilmcehennemi2",
     "OnLineFilmPaket",
     "UserlvntPaket"
   ],
-  "nuvioProviders": 3,
+  "nuvioProviders": 2,
   "errors": []
 }
